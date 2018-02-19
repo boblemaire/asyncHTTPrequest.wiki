@@ -1,1 +1,0 @@
-[asyncHTTPrequest()](https://github.com/boblemaire/asyncHTTPrequest/wiki/asyncHTTPrequest())
