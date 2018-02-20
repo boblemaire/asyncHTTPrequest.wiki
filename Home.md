@@ -1,2 +1,2 @@
-Please see the index for a list of references to the various methods.
+Please see the sidebar for a list of references to the various functions.
 
