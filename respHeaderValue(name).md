@@ -2,6 +2,6 @@
 
 Return the value of the named response header.
 
-name is <const char *> _case insensitive_
+name is type const char * _case insensitive_
 
-return value is <char*>
+return value is type char*
