@@ -1,6 +1,6 @@
 ## Functions
 
-* [setDebug](https://github.com/boblemaire/asyncHTTPrequest/wiki/setDebug(bool))
+* [setDebug](https://github.com/boblemaire/asyncHTTPrequest/wiki/setDebug(bool)) 
 * [open()](https://github.com/boblemaire/asyncHTTPrequest/wiki/open(transaction-type,-URL)) 
 * [onReadyStateChange()](https://github.com/boblemaire/asyncHTTPrequest/wiki/onReadyStateChange(callback,-arg)) 
 * [setRxTimeout()](https://github.com/boblemaire/asyncHTTPrequest/wiki/setRxTimeout(seconds))
