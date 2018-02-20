@@ -4,4 +4,4 @@ Return the current contents of the response buffer as a String.  If called while
 
 See the discussion on response data retrieval for details.
 
-return is <String>
+return is type String.
