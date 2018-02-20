@@ -1,6 +1,6 @@
 # onData(onDataCB, arg)
 
-Set a callback to be issued whenever new data is received.
+Set a callback for when new data is received.
 
 the callback is defined as:
 
