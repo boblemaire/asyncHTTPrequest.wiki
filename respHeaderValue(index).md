@@ -2,6 +2,6 @@
 
 Return the value of the indexed response header.
 
-index is <int>
+index is type int
 
-returned value is <char*>
+returned value is type char*
