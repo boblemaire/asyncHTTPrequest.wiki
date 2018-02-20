@@ -11,7 +11,7 @@
 * [abort()](https://github.com/boblemaire/asyncHTTPrequest/wiki/abort();)
 * [readyState()](https://github.com/boblemaire/asyncHTTPrequest/wiki/readyState())
 * [respHeaderCount()](https://github.com/boblemaire/asyncHTTPrequest/wiki/respHeaderCount())
-* [respHeaderName](https://github.com/boblemaire/asyncHTTPrequest/wiki/respHeaderName())
+* [respHeaderName()](https://github.com/boblemaire/asyncHTTPrequest/wiki/respHeaderName())
 * [respHeaderValue()](https://github.com/boblemaire/asyncHTTPrequest/wiki/respHeaderValue(index))
 * [respHeaderExists()](https://github.com/boblemaire/asyncHTTPrequest/wiki/respHeaderExits(name))
 * [headers()](https://github.com/boblemaire/asyncHTTPrequest/wiki/headers())
