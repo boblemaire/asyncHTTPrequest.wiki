@@ -6,5 +6,5 @@ the callback is defined as:
 
 `typedef std::function<void(void*, asyncHTTPrequest*, size_t available)> onDataCB;`
 
-arg is <void*>
+arg is type void*
 
