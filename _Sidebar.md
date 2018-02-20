@@ -1,8 +1,8 @@
 ## Functions
 
-* [setDebug](https://github.com/boblemaire/asyncHTTPrequest/wiki/setDebug(bool)) 
-* [open()](https://github.com/boblemaire/asyncHTTPrequest/wiki/open(transaction-type,-URL)) 
-* [onReadyStateChange()](https://github.com/boblemaire/asyncHTTPrequest/wiki/onReadyStateChange(callback,-arg)) 
+* [setDebug](https://github.com/boblemaire/asyncHTTPrequest/wiki/setDebug(bool))
+* [open()](https://github.com/boblemaire/asyncHTTPrequest/wiki/open(transaction-type,-URL))
+* [onReadyStateChange()](https://github.com/boblemaire/asyncHTTPrequest/wiki/onReadyStateChange(callback,-arg))
 * [setRxTimeout()](https://github.com/boblemaire/asyncHTTPrequest/wiki/setRxTimeout(seconds))
 * [setAckTimeout()](https://github.com/boblemaire/asyncHTTPrequest/wiki/setAckTimeout(milliseconds))
 * [setReqHeader()](https://github.com/boblemaire/asyncHTTPrequest/wiki/setReqHeader(name,-value))
