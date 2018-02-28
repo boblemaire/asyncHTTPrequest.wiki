@@ -20,6 +20,4 @@
 * [responseLength()](https://github.com/boblemaire/asyncHTTPrequest/wiki/responseLength())
 * [respHTTPcode](https://github.com/boblemaire/asyncHTTPrequest/wiki/responseHTTPcode())
 * [responseText()](https://github.com/boblemaire/asyncHTTPrequest/wiki/responseText())
-* [respStringPtr()](https://github.com/boblemaire/asyncHTTPrequest/wiki/responseStringPtr())
-
 * [elapsedTime()](https://github.com/boblemaire/asyncHTTPrequest/wiki/elapsedTime())
